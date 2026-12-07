@@ -82,5 +82,5 @@ dev = [
   "pytest-xdist>=3.8.0",
   "pytest-asyncio>=1.5.0",
   "prek>=0.5.12",
-  "ty>=0.0.114",
+  "ty>=1.2.0",
 ]
