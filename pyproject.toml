@@ -79,8 +79,8 @@ dev = [
   "textual-dev>=1.8.0",
   "pytest-textual-snapshot>=1.1.0",
   "types-jmespath>=1.1.0.20260724",
-  "pytest-xdist>=3.8.0",
+  "pytest-xdist>=3.9.0",
   "pytest-asyncio>=1.5.0",
   "prek>=0.6.1",
-  "ty>=0.0.115",
+  "ty>=1.4.0",
 ]
