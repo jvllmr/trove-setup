@@ -6,7 +6,7 @@ authors = [{ name = "Jan Vollmer", email = "jan@vllmr.dev" }]
 dependencies = [
   "textual>=8.2.8",
   "trove-classifiers>=2026.9.21.13",
-  "typer>=0.29.5",
+  "typer>=0.30.3",
   "tomlkit>=0.15.3",
   "jmespath>=1.1.0",
   "rich>=15.0.0",
